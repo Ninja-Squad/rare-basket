@@ -82,12 +82,12 @@ tasks {
 dependencyManagement {
     imports {
         mavenBom("org.keycloak.bom:keycloak-adapter-bom:25.0.6")
-        mavenBom("org.springframework.cloud:spring-cloud-dependencies:2026.0.0")
+        mavenBom("org.springframework.cloud:spring-cloud-dependencies:2026.0.1")
     }
 }
 
 dependencies {
-    val itextVersion = "9.8.1"
+    val itextVersion = "9.8.2"
 
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
     implementation("org.springframework.boot:spring-boot-starter-data-jpa")
